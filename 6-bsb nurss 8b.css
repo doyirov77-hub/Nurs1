@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<title>Tábiyat haqqında</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Tábiyat haqqında</h1>
+<nav>
+<ul>
+<li><a href="index.html">Bas bet</a></li>
+<li><a href="about.html">Tábiyat haqqında</a>
+<li><a href="gallery.html">Galereya</a></li>
+<li><a href="contact.html">baylanıs</a></li>
+</ul>
+</nav>
+</header>
+
+<section>
+<h2>Tábiyat baylıqları</h2>
+
+<table>
+<tr>
+<th>Baylı túri</th>
+Misallar.
+</tr>
+<tr>
+<td>Ósimlikler</td>
+<td>Terekler, guller</td>
+</tr>
+<tr>
+<td>Haywanlar</td>
+Quslar, balıqlar
+</tr>
+<tr>
+paydalı qazılmalar
+Altın, neft
+</tr>
+</table>
+bólim
+
+</body>
+</html>
